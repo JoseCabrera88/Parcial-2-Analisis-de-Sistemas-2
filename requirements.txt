@@ -1,0 +1,9 @@
+# Para pruebas unitarias
+httpx
+# Para pruebas unitarias
+pytest
+fastapi
+uvicorn[standard]
+alembic
+psycopg2-binary
+sqlalchemy
